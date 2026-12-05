@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:44:38+00:00",
+  "generated_at": "2026-12-05T09:44:54+00:00",
   "model": "men v10m (v6+Massey) + cond-order / girls v1 ensemble (seed-only)",
   "days": [
     {
@@ -4257,61 +4257,61 @@
               "car_no": 2,
               "frame": 2,
               "name": "角田吏",
-              "p_win": 0.6578,
-              "p_top3": 0.8951,
+              "p_win": 0.6644,
+              "p_top3": 0.8978,
               "score": 76.91
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "菱沼元樹",
-              "p_win": 0.1423,
-              "p_top3": 0.4135,
+              "p_win": 0.1454,
+              "p_top3": 0.4152,
               "score": 75.2
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "加藤大輔",
-              "p_win": 0.0595,
-              "p_top3": 0.3775,
+              "p_win": 0.06,
+              "p_top3": 0.3862,
               "score": 74.0
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "橋本祐司",
-              "p_win": 0.0533,
-              "p_top3": 0.3182,
+              "p_win": 0.0495,
+              "p_top3": 0.3405,
               "score": 69.87
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "篠田樹",
-              "p_win": 0.0509,
-              "p_top3": 0.2441,
+              "p_win": 0.0468,
+              "p_top3": 0.2643,
               "score": 70.16
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "深井高志",
-              "p_win": 0.026,
-              "p_top3": 0.417,
+              "p_win": 0.0275,
+              "p_top3": 0.4123,
               "score": 72.4
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "市川博章",
-              "p_win": 0.0101,
-              "p_top3": 0.2185,
+              "p_win": 0.0064,
+              "p_top3": 0.2025,
               "score": 68.79
             }
           ],
           "nisya_tan": "2-3",
-          "sanren_tan": "2-3-5",
+          "sanren_tan": "2-5-3",
           "nisya_fuku": "2=3",
           "sanren_fuku": "2=3=5",
           "wide": "2=3",
@@ -4333,62 +4333,62 @@
               "car_no": 3,
               "frame": 3,
               "name": "吉岡竜太",
-              "p_win": 0.8158,
-              "p_top3": 0.9846,
+              "p_win": 0.8128,
+              "p_top3": 0.9795,
               "score": 79.77
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "山田祐太",
-              "p_win": 0.0764,
-              "p_top3": 0.3144,
+              "p_win": 0.0915,
+              "p_top3": 0.3399,
               "score": 72.0
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "高田大輔",
-              "p_win": 0.0665,
-              "p_top3": 0.7651,
+              "p_win": 0.0624,
+              "p_top3": 0.7562,
               "score": 69.33
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "西巻秀太",
-              "p_win": 0.0248,
-              "p_top3": 0.2794,
+              "p_win": 0.0211,
+              "p_top3": 0.3095,
               "score": 71.26
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "黒崎直行",
-              "p_win": 0.0078,
-              "p_top3": 0.2213,
+              "p_win": 0.0062,
+              "p_top3": 0.2398,
               "score": 70.5
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "高尾剛文",
-              "p_win": 0.0065,
-              "p_top3": 0.3983,
+              "p_win": 0.0042,
+              "p_top3": 0.3908,
               "score": 68.69
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "井上典善",
-              "p_win": 0.0021,
-              "p_top3": 0.0209,
+              "p_win": 0.0018,
+              "p_top3": 0.0256,
               "score": 63.57
             }
           ],
-          "nisya_tan": "3-5",
+          "nisya_tan": "3-7",
           "sanren_tan": "3-7-2",
-          "nisya_fuku": "3=5",
+          "nisya_fuku": "3=7",
           "sanren_fuku": "2=3=7",
           "wide": "3=5",
           "waku_tan": "3-5",
@@ -4557,61 +4557,61 @@
               "car_no": 4,
               "frame": 4,
               "name": "植木和広",
-              "p_win": 0.3603,
-              "p_top3": 0.757,
+              "p_win": 0.3517,
+              "p_top3": 0.7523,
               "score": 87.69
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "二條祐也",
-              "p_win": 0.297,
-              "p_top3": 0.6758,
+              "p_win": 0.3005,
+              "p_top3": 0.6994,
               "score": 85.72
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "照井力斗",
-              "p_win": 0.2223,
-              "p_top3": 0.5783,
+              "p_win": 0.2072,
+              "p_top3": 0.5804,
               "score": 84.68
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "増田仁",
-              "p_win": 0.0833,
-              "p_top3": 0.3347,
+              "p_win": 0.1034,
+              "p_top3": 0.3792,
               "score": 81.3
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "田村浩章",
-              "p_win": 0.02,
-              "p_top3": 0.3328,
+              "p_win": 0.0224,
+              "p_top3": 0.3478,
               "score": 80.8
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "柴田功一郎",
-              "p_win": 0.0144,
-              "p_top3": 0.1216,
+              "p_win": 0.011,
+              "p_top3": 0.1378,
               "score": 79.52
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "穴井利久",
-              "p_win": 0.0027,
-              "p_top3": 0.0322,
+              "p_win": 0.0038,
+              "p_top3": 0.0353,
               "score": 76.71
             }
           ],
           "nisya_tan": "4-1",
-          "sanren_tan": "4-1-2",
+          "sanren_tan": "2-4-1",
           "nisya_fuku": "1=4",
           "sanren_fuku": "1=2=4",
           "wide": "1=4",
@@ -4633,56 +4633,56 @@
               "car_no": 1,
               "frame": 1,
               "name": "片山智晴",
-              "p_win": 0.4812,
-              "p_top3": 0.8886,
+              "p_win": 0.48,
+              "p_top3": 0.889,
               "score": 88.58
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "山崎航",
-              "p_win": 0.2608,
-              "p_top3": 0.7764,
+              "p_win": 0.2587,
+              "p_top3": 0.7817,
               "score": 87.28
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "橋谷成海",
-              "p_win": 0.1252,
-              "p_top3": 0.3044,
+              "p_win": 0.1236,
+              "p_top3": 0.3122,
               "score": 82.16
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "近藤寛央",
-              "p_win": 0.0901,
-              "p_top3": 0.3374,
+              "p_win": 0.0882,
+              "p_top3": 0.3361,
               "score": 85.33
-            },
-            {
-              "car_no": 2,
-              "frame": 2,
-              "name": "佐藤謙",
-              "p_win": 0.0168,
-              "p_top3": 0.1512,
-              "score": 82.95
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "米原大輔",
-              "p_win": 0.0136,
+              "p_win": 0.0207,
               "p_top3": 0.0587,
               "score": 80.52
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "佐藤謙",
+              "p_win": 0.0165,
+              "p_top3": 0.1521,
+              "score": 82.95
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "佐伯辰哉",
-              "p_win": 0.0124,
-              "p_top3": 0.3732,
+              "p_win": 0.0123,
+              "p_top3": 0.3763,
               "score": 79.38
             }
           ],
@@ -4709,48 +4709,48 @@
               "car_no": 7,
               "frame": 6,
               "name": "石川航大",
-              "p_win": 0.4567,
-              "p_top3": 0.8747,
+              "p_win": 0.4512,
+              "p_top3": 0.878,
               "score": 89.16
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "阿部兼士",
-              "p_win": 0.287,
-              "p_top3": 0.8195,
+              "p_win": 0.2899,
+              "p_top3": 0.8295,
               "score": 89.25
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "田中誇士",
-              "p_win": 0.0995,
-              "p_top3": 0.3408,
+              "p_win": 0.0977,
+              "p_top3": 0.3427,
               "score": 85.38
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "三浦生誠",
-              "p_win": 0.0833,
-              "p_top3": 0.2458,
+              "p_win": 0.0855,
+              "p_top3": 0.2471,
               "score": 81.38
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "須永勝太",
-              "p_win": 0.0501,
-              "p_top3": 0.2091,
+              "p_win": 0.0524,
+              "p_top3": 0.2193,
               "score": 82.3
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "中西司",
-              "p_win": 0.0183,
-              "p_top3": 0.2109,
+              "p_win": 0.0182,
+              "p_top3": 0.2171,
               "score": 83.39
             },
             {
@@ -4758,7 +4758,7 @@
               "frame": 6,
               "name": "山本貴章",
               "p_win": 0.0051,
-              "p_top3": 0.1509,
+              "p_top3": 0.1518,
               "score": 79.0
             }
           ],
@@ -4785,16 +4785,16 @@
               "car_no": 2,
               "frame": 2,
               "name": "杉浦颯太",
-              "p_win": 0.7348,
-              "p_top3": 0.9799,
+              "p_win": 0.7377,
+              "p_top3": 0.9806,
               "score": 94.1
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "松本昂大",
-              "p_win": 0.0964,
-              "p_top3": 0.3996,
+              "p_win": 0.0971,
+              "p_top3": 0.4101,
               "score": 84.26
             },
             {
@@ -4802,39 +4802,39 @@
               "frame": 6,
               "name": "大橋徹",
               "p_win": 0.0854,
-              "p_top3": 0.7422,
+              "p_top3": 0.7529,
               "score": 85.71
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "屋良朝春",
-              "p_win": 0.0524,
-              "p_top3": 0.3777,
+              "p_win": 0.0516,
+              "p_top3": 0.3779,
               "score": 82.18
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "内村竜也",
-              "p_win": 0.0168,
-              "p_top3": 0.1552,
+              "p_win": 0.0143,
+              "p_top3": 0.1562,
               "score": 81.28
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "新井剛央",
-              "p_win": 0.0109,
-              "p_top3": 0.3519,
+              "p_win": 0.0108,
+              "p_top3": 0.3581,
               "score": 81.9
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "米澤大輔",
-              "p_win": 0.0032,
-              "p_top3": 0.085,
+              "p_win": 0.0031,
+              "p_top3": 0.0856,
               "score": 78.53
             }
           ],
@@ -4861,47 +4861,47 @@
               "car_no": 5,
               "frame": 5,
               "name": "望月一成",
-              "p_win": 0.4491,
-              "p_top3": 0.7234,
+              "p_win": 0.4488,
+              "p_top3": 0.7311,
               "score": 91.28
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "大木雅也",
-              "p_win": 0.2108,
-              "p_top3": 0.6098,
+              "p_win": 0.2109,
+              "p_top3": 0.6116,
               "score": 91.09
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "三澤康人",
-              "p_win": 0.095,
-              "p_top3": 0.6892,
+              "p_win": 0.0951,
+              "p_top3": 0.6877,
               "score": 91.91
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "中村良二",
-              "p_win": 0.091,
-              "p_top3": 0.2578,
+              "p_win": 0.0911,
+              "p_top3": 0.2592,
               "score": 92.52
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "藤井將",
-              "p_win": 0.0734,
-              "p_top3": 0.2033,
+              "p_win": 0.0736,
+              "p_top3": 0.2031,
               "score": 90.36
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "佐藤朋也",
-              "p_win": 0.0412,
+              "p_win": 0.0411,
               "p_top3": 0.2132,
               "score": 91.77
             },
@@ -4909,8 +4909,8 @@
               "car_no": 1,
               "frame": 1,
               "name": "長井優斗",
-              "p_win": 0.0396,
-              "p_top3": 0.2079,
+              "p_win": 0.0394,
+              "p_top3": 0.2084,
               "score": 90.48
             }
           ],
@@ -5165,62 +5165,62 @@
               "car_no": 5,
               "frame": 5,
               "name": "伊藤京介",
-              "p_win": 0.5346,
-              "p_top3": 0.9379,
+              "p_win": 0.515,
+              "p_top3": 0.9401,
               "score": 94.5
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "今野大輔",
-              "p_win": 0.214,
-              "p_top3": 0.6775,
+              "p_win": 0.1991,
+              "p_top3": 0.6927,
               "score": 94.5
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "筒井裕哉",
-              "p_win": 0.1589,
-              "p_top3": 0.7565,
+              "p_win": 0.1891,
+              "p_top3": 0.7695,
               "score": 93.66
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "山崎駿哉",
-              "p_win": 0.0524,
-              "p_top3": 0.3619,
+              "p_win": 0.0512,
+              "p_top3": 0.3343,
               "score": 88.71
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "赤塚悠人",
-              "p_win": 0.0326,
-              "p_top3": 0.2245,
+              "p_win": 0.0397,
+              "p_top3": 0.2264,
               "score": 87.14
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "川又裕樹",
-              "p_win": 0.0046,
-              "p_top3": 0.1401,
+              "p_win": 0.0042,
+              "p_top3": 0.1372,
               "score": 85.58
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "渡邊一洋",
-              "p_win": 0.0028,
-              "p_top3": 0.1028,
+              "p_win": 0.0019,
+              "p_top3": 0.1065,
               "score": 82.19
             }
           ],
-          "nisya_tan": "5-4",
+          "nisya_tan": "5-1",
           "sanren_tan": "5-1-4",
-          "nisya_fuku": "4=5",
+          "nisya_fuku": "1=5",
           "sanren_fuku": "1=4=5",
           "wide": "4=5",
           "waku_tan": "5-4",
@@ -5241,57 +5241,57 @@
               "car_no": 5,
               "frame": 5,
               "name": "岡部陸斗",
-              "p_win": 0.5342,
-              "p_top3": 0.9317,
+              "p_win": 0.5641,
+              "p_top3": 0.9171,
               "score": 93.61
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "荒木貴大",
-              "p_win": 0.3128,
-              "p_top3": 0.8319,
+              "p_win": 0.2998,
+              "p_top3": 0.8311,
               "score": 90.72
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "重倉高史",
-              "p_win": 0.0943,
-              "p_top3": 0.4457,
+              "p_win": 0.0763,
+              "p_top3": 0.3582,
               "score": 88.37
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "楠野史尭",
-              "p_win": 0.027,
-              "p_top3": 0.5544,
+              "p_win": 0.0254,
+              "p_top3": 0.5184,
               "score": 85.58
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "山田祥明",
-              "p_win": 0.0109,
-              "p_top3": 0.1752,
+              "p_win": 0.0126,
+              "p_top3": 0.1717,
               "score": 82.3
-            },
-            {
-              "car_no": 6,
-              "frame": 6,
-              "name": "竹澤雅也",
-              "p_win": 0.0106,
-              "p_top3": 0.092,
-              "score": 77.88
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "中野智公",
-              "p_win": 0.0102,
-              "p_top3": 0.1248,
+              "p_win": 0.0116,
+              "p_top3": 0.1241,
               "score": 82.04
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "竹澤雅也",
+              "p_win": 0.0101,
+              "p_top3": 0.0684,
+              "score": 77.88
             }
           ],
           "nisya_tan": "5-1",
@@ -5317,54 +5317,54 @@
               "car_no": 1,
               "frame": 1,
               "name": "大川龍二",
-              "p_win": 0.5141,
-              "p_top3": 0.7876,
+              "p_win": 0.5514,
+              "p_top3": 0.8162,
               "score": 103.95
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "磯田旭",
-              "p_win": 0.1799,
-              "p_top3": 0.5366,
+              "p_win": 0.1757,
+              "p_top3": 0.5471,
               "score": 99.09
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "木村幸希",
-              "p_win": 0.161,
-              "p_top3": 0.5638,
+              "p_win": 0.15,
+              "p_top3": 0.5415,
               "score": 96.65
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "山本奨",
-              "p_win": 0.0625,
-              "p_top3": 0.4664,
+              "p_win": 0.0537,
+              "p_top3": 0.4626,
               "score": 98.78
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "小榑佑弥",
-              "p_win": 0.0587,
-              "p_top3": 0.2448,
+              "p_win": 0.0445,
+              "p_top3": 0.2757,
               "score": 93.42
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "西村行貴",
-              "p_win": 0.0238,
-              "p_top3": 0.3262,
+              "p_win": 0.0248,
+              "p_top3": 0.2816,
               "score": 96.0
             }
           ],
-          "nisya_tan": "1-2",
+          "nisya_tan": "1-4",
           "sanren_tan": "1-4-2",
-          "nisya_fuku": "1=2",
+          "nisya_fuku": "1=4",
           "sanren_fuku": "1=2=4",
           "wide": "1=2",
           "waku_tan": "1-2",
@@ -5385,62 +5385,62 @@
               "car_no": 1,
               "frame": 1,
               "name": "一戸康宏",
-              "p_win": 0.5797,
-              "p_top3": 0.7861,
+              "p_win": 0.5556,
+              "p_top3": 0.8308,
               "score": 103.66
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "徳永哲人",
-              "p_win": 0.2037,
-              "p_top3": 0.4897,
+              "p_win": 0.2091,
+              "p_top3": 0.5102,
               "score": 99.5
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "相川永伍",
-              "p_win": 0.1004,
-              "p_top3": 0.6588,
+              "p_win": 0.1261,
+              "p_top3": 0.6475,
               "score": 95.79
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "高原仁志",
-              "p_win": 0.0644,
-              "p_top3": 0.5022,
+              "p_win": 0.0667,
+              "p_top3": 0.4999,
               "score": 96.73
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "岡光良",
-              "p_win": 0.0252,
-              "p_top3": 0.3996,
+              "p_win": 0.0189,
+              "p_top3": 0.3916,
               "score": 95.5
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "笹倉慎也",
-              "p_win": 0.0165,
-              "p_top3": 0.2108,
+              "p_win": 0.0155,
+              "p_top3": 0.2317,
               "score": 94.78
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "佐藤成人",
-              "p_win": 0.01,
-              "p_top3": 0.1088,
+              "p_win": 0.0081,
+              "p_top3": 0.1133,
               "score": 94.04
             }
           ],
-          "nisya_tan": "1-2",
-          "sanren_tan": "1-2-7",
-          "nisya_fuku": "1=2",
+          "nisya_tan": "1-7",
+          "sanren_tan": "1-7-2",
+          "nisya_fuku": "1=7",
           "sanren_fuku": "1=2=7",
           "wide": "1=2",
           "waku_tan": "1-2",
@@ -5461,55 +5461,55 @@
               "car_no": 2,
               "frame": 2,
               "name": "田中晴基",
-              "p_win": 0.3138,
-              "p_top3": 0.708,
+              "p_win": 0.3108,
+              "p_top3": 0.7072,
               "score": 103.37
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "佐々木堅次",
-              "p_win": 0.1626,
-              "p_top3": 0.4994,
+              "p_win": 0.1702,
+              "p_top3": 0.4888,
               "score": 98.44
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "市橋司優人",
-              "p_win": 0.1421,
-              "p_top3": 0.3951,
+              "p_win": 0.1413,
+              "p_top3": 0.388,
               "score": 100.5
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "小堺浩二",
-              "p_win": 0.1295,
-              "p_top3": 0.4433,
+              "p_win": 0.1285,
+              "p_top3": 0.434,
               "score": 99.21
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "志村龍己",
-              "p_win": 0.1234,
-              "p_top3": 0.3121,
+              "p_win": 0.1222,
+              "p_top3": 0.3106,
               "score": 101.22
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "坂本健太郎",
-              "p_win": 0.0683,
-              "p_top3": 0.4253,
+              "p_win": 0.0664,
+              "p_top3": 0.4205,
               "score": 102.64
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "岡田亮太",
-              "p_win": 0.0603,
+              "p_win": 0.0606,
               "p_top3": 0.1616,
               "score": 95.24
             }
@@ -5537,23 +5537,23 @@
               "car_no": 1,
               "frame": 1,
               "name": "佐々木雄一",
-              "p_win": 0.3009,
-              "p_top3": 0.6628,
+              "p_win": 0.3025,
+              "p_top3": 0.6616,
               "score": 104.66
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "原田研太朗",
-              "p_win": 0.2893,
-              "p_top3": 0.5901,
+              "p_win": 0.2871,
+              "p_top3": 0.5845,
               "score": 102.04
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "川口雄太",
-              "p_win": 0.1719,
+              "p_win": 0.171,
               "p_top3": 0.4748,
               "score": 100.52
             },
@@ -5561,24 +5561,24 @@
               "car_no": 4,
               "frame": 4,
               "name": "木村弘",
-              "p_win": 0.1131,
-              "p_top3": 0.3845,
+              "p_win": 0.114,
+              "p_top3": 0.3844,
               "score": 98.73
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "齋藤雄行",
-              "p_win": 0.0743,
-              "p_top3": 0.2525,
+              "p_win": 0.0746,
+              "p_top3": 0.2518,
               "score": 97.92
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "中田雄喜",
-              "p_win": 0.0305,
-              "p_top3": 0.4053,
+              "p_win": 0.0308,
+              "p_top3": 0.395,
               "score": 100.32
             },
             {
@@ -5613,40 +5613,40 @@
               "car_no": 7,
               "frame": 6,
               "name": "和田圭",
-              "p_win": 0.3662,
-              "p_top3": 0.7647,
+              "p_win": 0.365,
+              "p_top3": 0.7603,
               "score": 110.36
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "西田優大",
-              "p_win": 0.258,
-              "p_top3": 0.6933,
+              "p_win": 0.2575,
+              "p_top3": 0.6948,
               "score": 108.86
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "神田紘輔",
-              "p_win": 0.1687,
-              "p_top3": 0.5653,
+              "p_win": 0.1688,
+              "p_top3": 0.5595,
               "score": 108.45
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "村田祐樹",
-              "p_win": 0.0993,
-              "p_top3": 0.2772,
+              "p_win": 0.0989,
+              "p_top3": 0.2719,
               "score": 105.0
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "星野洋輝",
-              "p_win": 0.0918,
-              "p_top3": 0.5288,
+              "p_win": 0.0937,
+              "p_top3": 0.5274,
               "score": 107.44
             },
             {
@@ -5689,32 +5689,32 @@
               "car_no": 7,
               "frame": 6,
               "name": "根田空史",
-              "p_win": 0.326,
-              "p_top3": 0.5871,
+              "p_win": 0.3262,
+              "p_top3": 0.5855,
               "score": 108.65
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "佐々木眞也",
-              "p_win": 0.3044,
-              "p_top3": 0.7055,
+              "p_win": 0.304,
+              "p_top3": 0.6987,
               "score": 111.92
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "上田国広",
-              "p_win": 0.1583,
-              "p_top3": 0.5491,
+              "p_win": 0.158,
+              "p_top3": 0.5506,
               "score": 106.4
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "福永大智",
-              "p_win": 0.1233,
-              "p_top3": 0.4336,
+              "p_win": 0.1235,
+              "p_top3": 0.4273,
               "score": 105.41
             },
             {
@@ -5722,14 +5722,14 @@
               "frame": 2,
               "name": "高橋晋也",
               "p_win": 0.053,
-              "p_top3": 0.1829,
+              "p_top3": 0.182,
               "score": 101.5
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "大屋健司",
-              "p_win": 0.0223,
+              "p_win": 0.0225,
               "p_top3": 0.2796,
               "score": 103.47
             },
@@ -5737,8 +5737,8 @@
               "car_no": 6,
               "frame": 6,
               "name": "高橋昇平",
-              "p_win": 0.0127,
-              "p_top3": 0.0914,
+              "p_win": 0.0128,
+              "p_top3": 0.0956,
               "score": 100.44
             }
           ],
@@ -5765,48 +5765,48 @@
               "car_no": 1,
               "frame": 1,
               "name": "宿口陽一",
-              "p_win": 0.4554,
-              "p_top3": 0.8617,
+              "p_win": 0.4565,
+              "p_top3": 0.8647,
               "score": 110.42
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "杉浦侑吾",
-              "p_win": 0.2993,
-              "p_top3": 0.8599,
+              "p_win": 0.3004,
+              "p_top3": 0.8597,
               "score": 110.82
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "岩谷拓磨",
-              "p_win": 0.1025,
-              "p_top3": 0.3171,
+              "p_win": 0.1011,
+              "p_top3": 0.3122,
               "score": 105.2
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "中川誠一郎",
-              "p_win": 0.0671,
-              "p_top3": 0.3375,
+              "p_win": 0.0675,
+              "p_top3": 0.3272,
               "score": 106.68
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "清水剛志",
-              "p_win": 0.0384,
-              "p_top3": 0.2614,
+              "p_win": 0.0385,
+              "p_top3": 0.2569,
               "score": 104.88
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "上杉嘉槻",
-              "p_win": 0.0251,
-              "p_top3": 0.0898,
+              "p_win": 0.0237,
+              "p_top3": 0.0886,
               "score": 93.08
             },
             {
@@ -5814,7 +5814,7 @@
               "frame": 4,
               "name": "武藤篤弘",
               "p_win": 0.0122,
-              "p_top3": 0.4077,
+              "p_top3": 0.4097,
               "score": 101.27
             }
           ],
