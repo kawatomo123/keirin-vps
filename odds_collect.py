@@ -15,7 +15,8 @@
 リクエスト予算（サーキットブレーカー規律のため明記）:
   - 対象は発走120分前〜発走直前のレースだけ（通常時で同時に3〜6レース、
     多い日でも12レース程度）。オッズは1レース1ページ（全券種入り）。
-  - 30分以上先のレースは10分間隔、30分以内は5分間隔（cron は5分毎）。
+  - 全レース5分間隔（cron は5分毎）。2026-12-21 本人決定で、遠方レースの
+    10分間引きを廃止（アプリ側の表示期限20分緩和と対）。
   - 上限の目安: 1 tick 最大 約15リクエスト（対象レース＋日次インデックス）、開催時間帯のみ。
   - 単一スレッド、リクエスト間隔1.5秒（既存 collector.py と同じ作法）。
   - ブロック形状（403/429/極小ボディ）が3連続 → 回路を開く（1時間、
@@ -507,7 +508,7 @@ def main():
                 continue
             key = f"{t['date']}|{t['venue']}|{t['race_no']}"
             mins_to_start = (t["start_dt"] - now).total_seconds() / 60.0
-            interval = 5 * 60 if mins_to_start <= 30 else 10 * 60
+            interval = 5 * 60
             last = last_fetch.get(key, 0)
             if ts - last < interval and key in live:
                 continue
