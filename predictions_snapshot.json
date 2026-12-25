@@ -1,544 +1,1076 @@
 {
- "generated_at": "2026-12-25T09:42:59+00:00",
- "model": "men U5 ensemble (seed-mean) + s_ord order / girls v1 ensemble (seed-only)",
- "days": [
-  {
-   "date": "2026-12-25",
-   "partial": true,
-   "races": [
+  "generated_at": "2026-12-25T11:02:20+00:00",
+  "model": "men U5 ensemble (seed-mean) + s_ord order / girls v1 ensemble (seed-only)",
+  "days": [
     {
-     "race_id": "8620261224010101",
-     "venue": "別府",
-     "race_no": 1,
-     "race_name": "Ａ級予選",
-     "start_time": "20:57",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "入江航太",
-       "p_win": 0.4167,
-       "p_top3": 0.5037,
-       "score": 88.0
-      },
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "好永晃",
-       "p_win": 0.1491,
-       "p_top3": 0.4608,
-       "score": 89.81
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "岩城佑典",
-       "p_win": 0.1318,
-       "p_top3": 0.2254,
-       "score": 82.81
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "富永益生",
-       "p_win": 0.1175,
-       "p_top3": 0.3803,
-       "score": 87.8
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "小岩哲也",
-       "p_win": 0.074,
-       "p_top3": 0.2144,
-       "score": 84.07
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "田中秀治",
-       "p_win": 0.0629,
-       "p_top3": 0.2043,
-       "score": 83.25
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "堂村知哉",
-       "p_win": 0.0479,
-       "p_top3": 0.1495,
-       "score": 82.71
-      }
-     ],
-     "nisya_tan": "2-1",
-     "sanren_tan": "2-1-3",
-     "nisya_fuku": "1=2",
-     "sanren_fuku": "1=2=3",
-     "wide": "1=2",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.1836,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010102",
-     "venue": "別府",
-     "race_no": 2,
-     "race_name": "Ａ級予選",
-     "start_time": "21:21",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "阿部充宏",
-       "p_win": 0.1925,
-       "p_top3": 0.2764,
-       "score": 87.06
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "松岡晋乃介",
-       "p_win": 0.1849,
-       "p_top3": 0.2633,
-       "score": 82.89
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "伊藤温希",
-       "p_win": 0.1722,
-       "p_top3": 0.4092,
-       "score": 87.0
-      },
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "阿部兼士",
-       "p_win": 0.1585,
-       "p_top3": 0.4385,
-       "score": 88.93
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "天野純平",
-       "p_win": 0.1552,
-       "p_top3": 0.2182,
-       "score": 81.84
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "宇根秀俊",
-       "p_win": 0.1117,
-       "p_top3": 0.2918,
-       "score": 84.74
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "米原大輔",
-       "p_win": 0.0251,
-       "p_top3": 0.0824,
-       "score": 79.88
-      }
-     ],
-     "nisya_tan": "2-5",
-     "sanren_tan": "3-1-2",
-     "nisya_fuku": "2=5",
-     "sanren_fuku": "1=2=3",
-     "wide": "2=5",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.0729,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010103",
-     "venue": "別府",
-     "race_no": 3,
-     "race_name": "Ａ級予選",
-     "start_time": "21:45",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "吉野太晟",
-       "p_win": 0.3392,
-       "p_top3": 0.6038,
-       "score": 87.96
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "山口聖矢",
-       "p_win": 0.2113,
-       "p_top3": 0.3917,
-       "score": 86.54
-      },
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "吉永好宏",
-       "p_win": 0.1254,
-       "p_top3": 0.3822,
-       "score": 88.5
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "村上卓茂",
-       "p_win": 0.1238,
-       "p_top3": 0.3427,
-       "score": 87.95
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "小山峻汰",
-       "p_win": 0.1105,
-       "p_top3": 0.1398,
-       "score": 79.75
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "飯塚直人",
-       "p_win": 0.0667,
-       "p_top3": 0.2009,
-       "score": 82.41
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "白川有司",
-       "p_win": 0.023,
-       "p_top3": 0.0986,
-       "score": 81.72
-      }
-     ],
-     "nisya_tan": "2-4",
-     "sanren_tan": "2-4-1",
-     "nisya_fuku": "2=4",
-     "sanren_fuku": "1=2=4",
-     "wide": "2=4",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.213,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010104",
-     "venue": "別府",
-     "race_no": 4,
-     "race_name": "Ａ級予選",
-     "start_time": "22:09",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "松下綾馬",
-       "p_win": 0.3858,
-       "p_top3": 0.4636,
-       "score": 90.03
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "藤岡徹也",
-       "p_win": 0.1915,
-       "p_top3": 0.423,
-       "score": 85.16
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "堀越翔己",
-       "p_win": 0.1182,
-       "p_top3": 0.2515,
-       "score": 80.85
-      },
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "大瀬戸潤一郎",
-       "p_win": 0.1118,
-       "p_top3": 0.3991,
-       "score": 88.66
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "上吹越俊一",
-       "p_win": 0.1077,
-       "p_top3": 0.2784,
-       "score": 84.29
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "坂本匡洋",
-       "p_win": 0.0585,
-       "p_top3": 0.2672,
-       "score": 86.75
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "武田良太",
-       "p_win": 0.0266,
-       "p_top3": 0.1456,
-       "score": 82.44
-      }
-     ],
-     "nisya_tan": "1-4",
-     "sanren_tan": "1-4-2",
-     "nisya_fuku": "1=4",
-     "sanren_fuku": "1=2=4",
-     "wide": "1=4",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.203,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010105",
-     "venue": "別府",
-     "race_no": 5,
-     "race_name": "Ａ級予選",
-     "start_time": "22:36",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "秋末蓮",
-       "p_win": 0.4673,
-       "p_top3": 0.6805,
-       "score": 88.66
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "松岡孝高",
-       "p_win": 0.1593,
-       "p_top3": 0.3014,
-       "score": 84.09
-      },
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "金山栄治",
-       "p_win": 0.1323,
-       "p_top3": 0.2964,
-       "score": 89.09
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "大庭正紀",
-       "p_win": 0.0766,
-       "p_top3": 0.277,
-       "score": 85.95
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "徳吉広紀",
-       "p_win": 0.062,
-       "p_top3": 0.2523,
-       "score": 84.95
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "中岡海",
-       "p_win": 0.057,
-       "p_top3": 0.0989,
-       "score": 76.33
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "上田学",
-       "p_win": 0.0455,
-       "p_top3": 0.1877,
-       "score": 81.96
-      }
-     ],
-     "nisya_tan": "2-5",
-     "sanren_tan": "2-1-5",
-     "nisya_fuku": "2=5",
-     "sanren_fuku": "1=2=5",
-     "wide": "2=5",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.2372,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010106",
-     "venue": "別府",
-     "race_no": 6,
-     "race_name": "Ａ級予選",
-     "start_time": "23:03",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "徳永泰粋",
-       "p_win": 0.4194,
-       "p_top3": 0.595,
-       "score": 88.79
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "三木健正",
-       "p_win": 0.248,
-       "p_top3": 0.3814,
-       "score": 84.3
-      },
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "小原亮哉",
-       "p_win": 0.1027,
-       "p_top3": 0.3904,
-       "score": 88.51
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "西谷岳文",
-       "p_win": 0.0722,
-       "p_top3": 0.1647,
-       "score": 81.83
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "高橋清太郎",
-       "p_win": 0.0567,
-       "p_top3": 0.2497,
-       "score": 85.86
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "良永浩一",
-       "p_win": 0.0554,
-       "p_top3": 0.1968,
-       "score": 82.77
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "志水祐彦",
-       "p_win": 0.0457,
-       "p_top3": 0.2333,
-       "score": 84.82
-      }
-     ],
-     "nisya_tan": "1-5",
-     "sanren_tan": "1-5-2",
-     "nisya_fuku": "1=5",
-     "sanren_fuku": "1=2=5",
-     "wide": "1=5",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.2017,
-     "zone": false
-    },
-    {
-     "race_id": "8620261224010107",
-     "venue": "別府",
-     "race_no": 7,
-     "race_name": "Ａ級初日特選",
-     "start_time": "23:30",
-     "lineup": "",
-     "segment": "men",
-     "riders": [
-      {
-       "car_no": 1,
-       "frame": 1,
-       "name": "薦田将伍",
-       "p_win": 0.2414,
-       "p_top3": 0.4358,
-       "score": 93.18
-      },
-      {
-       "car_no": 4,
-       "frame": 4,
-       "name": "石田拓真",
-       "p_win": 0.2102,
-       "p_top3": 0.4096,
-       "score": 91.95
-      },
-      {
-       "car_no": 5,
-       "frame": 5,
-       "name": "堀川敬太郎",
-       "p_win": 0.1741,
-       "p_top3": 0.3013,
-       "score": 91.0
-      },
-      {
-       "car_no": 7,
-       "frame": 6,
-       "name": "野村賢",
-       "p_win": 0.1566,
-       "p_top3": 0.3099,
-       "score": 90.52
-      },
-      {
-       "car_no": 2,
-       "frame": 2,
-       "name": "北野武史",
-       "p_win": 0.0954,
-       "p_top3": 0.3722,
-       "score": 92.87
-      },
-      {
-       "car_no": 6,
-       "frame": 6,
-       "name": "柳谷崇",
-       "p_win": 0.0713,
-       "p_top3": 0.2028,
-       "score": 90.42
-      },
-      {
-       "car_no": 3,
-       "frame": 3,
-       "name": "中村良二",
-       "p_win": 0.051,
-       "p_top3": 0.2345,
-       "score": 92.33
-      }
-     ],
-     "nisya_tan": "1-4",
-     "sanren_tan": "1-4-2",
-     "nisya_fuku": "1=4",
-     "sanren_fuku": "1=2=4",
-     "wide": "1=4",
-     "waku_tan": "",
-     "waku_fuku": "",
-     "trio_mass": 1.2031,
-     "zone": false
+      "date": "2026-12-25",
+      "partial": true,
+      "races": [
+        {
+          "race_id": "8620261224010101",
+          "venue": "別府",
+          "race_no": 1,
+          "race_name": "Ａ級予選",
+          "start_time": "20:57",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "入江航太",
+              "p_win": 0.4167,
+              "p_top3": 0.5037,
+              "score": 88.0
+            },
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "好永晃",
+              "p_win": 0.1491,
+              "p_top3": 0.4608,
+              "score": 89.81
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "岩城佑典",
+              "p_win": 0.1318,
+              "p_top3": 0.2254,
+              "score": 82.81
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "富永益生",
+              "p_win": 0.1175,
+              "p_top3": 0.3803,
+              "score": 87.8
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "小岩哲也",
+              "p_win": 0.074,
+              "p_top3": 0.2144,
+              "score": 84.07
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "田中秀治",
+              "p_win": 0.0629,
+              "p_top3": 0.2043,
+              "score": 83.25
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "堂村知哉",
+              "p_win": 0.0479,
+              "p_top3": 0.1495,
+              "score": 82.71
+            }
+          ],
+          "nisya_tan": "2-1",
+          "sanren_tan": "2-1-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.1836,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010102",
+          "venue": "別府",
+          "race_no": 2,
+          "race_name": "Ａ級予選",
+          "start_time": "21:21",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "阿部充宏",
+              "p_win": 0.1925,
+              "p_top3": 0.2764,
+              "score": 87.06
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "松岡晋乃介",
+              "p_win": 0.1849,
+              "p_top3": 0.2633,
+              "score": 82.89
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "伊藤温希",
+              "p_win": 0.1722,
+              "p_top3": 0.4092,
+              "score": 87.0
+            },
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "阿部兼士",
+              "p_win": 0.1585,
+              "p_top3": 0.4385,
+              "score": 88.93
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "天野純平",
+              "p_win": 0.1552,
+              "p_top3": 0.2182,
+              "score": 81.84
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "宇根秀俊",
+              "p_win": 0.1117,
+              "p_top3": 0.2918,
+              "score": 84.74
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "米原大輔",
+              "p_win": 0.0251,
+              "p_top3": 0.0824,
+              "score": 79.88
+            }
+          ],
+          "nisya_tan": "2-5",
+          "sanren_tan": "3-1-2",
+          "nisya_fuku": "2=5",
+          "sanren_fuku": "1=2=3",
+          "wide": "2=5",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.0718,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010103",
+          "venue": "別府",
+          "race_no": 3,
+          "race_name": "Ａ級予選",
+          "start_time": "21:45",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "吉野太晟",
+              "p_win": 0.3463,
+              "p_top3": 0.6038,
+              "score": 87.96
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "山口聖矢",
+              "p_win": 0.2157,
+              "p_top3": 0.3917,
+              "score": 86.54
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "村上卓茂",
+              "p_win": 0.1256,
+              "p_top3": 0.3427,
+              "score": 87.95
+            },
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "吉永好宏",
+              "p_win": 0.1206,
+              "p_top3": 0.3822,
+              "score": 88.5
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "小山峻汰",
+              "p_win": 0.1072,
+              "p_top3": 0.1398,
+              "score": 79.75
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "飯塚直人",
+              "p_win": 0.0608,
+              "p_top3": 0.2009,
+              "score": 82.41
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "白川有司",
+              "p_win": 0.0239,
+              "p_top3": 0.0986,
+              "score": 81.72
+            }
+          ],
+          "nisya_tan": "2-4",
+          "sanren_tan": "2-4-1",
+          "nisya_fuku": "2=4",
+          "sanren_fuku": "1=2=4",
+          "wide": "2=4",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2142,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010104",
+          "venue": "別府",
+          "race_no": 4,
+          "race_name": "Ａ級予選",
+          "start_time": "22:09",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "松下綾馬",
+              "p_win": 0.3858,
+              "p_top3": 0.4636,
+              "score": 90.03
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "藤岡徹也",
+              "p_win": 0.1915,
+              "p_top3": 0.423,
+              "score": 85.16
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "堀越翔己",
+              "p_win": 0.1182,
+              "p_top3": 0.2515,
+              "score": 80.85
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "大瀬戸潤一郎",
+              "p_win": 0.1118,
+              "p_top3": 0.3991,
+              "score": 88.66
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "上吹越俊一",
+              "p_win": 0.1077,
+              "p_top3": 0.2784,
+              "score": 84.29
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "坂本匡洋",
+              "p_win": 0.0585,
+              "p_top3": 0.2672,
+              "score": 86.75
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "武田良太",
+              "p_win": 0.0266,
+              "p_top3": 0.1456,
+              "score": 82.44
+            }
+          ],
+          "nisya_tan": "1-4",
+          "sanren_tan": "1-4-2",
+          "nisya_fuku": "1=4",
+          "sanren_fuku": "1=2=4",
+          "wide": "1=4",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.203,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010105",
+          "venue": "別府",
+          "race_no": 5,
+          "race_name": "Ａ級予選",
+          "start_time": "22:36",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "秋末蓮",
+              "p_win": 0.4673,
+              "p_top3": 0.6805,
+              "score": 88.66
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "松岡孝高",
+              "p_win": 0.1593,
+              "p_top3": 0.3014,
+              "score": 84.09
+            },
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "金山栄治",
+              "p_win": 0.1323,
+              "p_top3": 0.2964,
+              "score": 89.09
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "大庭正紀",
+              "p_win": 0.0766,
+              "p_top3": 0.277,
+              "score": 85.95
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "徳吉広紀",
+              "p_win": 0.062,
+              "p_top3": 0.2523,
+              "score": 84.95
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "中岡海",
+              "p_win": 0.057,
+              "p_top3": 0.0989,
+              "score": 76.33
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "上田学",
+              "p_win": 0.0455,
+              "p_top3": 0.1877,
+              "score": 81.96
+            }
+          ],
+          "nisya_tan": "2-5",
+          "sanren_tan": "2-1-5",
+          "nisya_fuku": "2=5",
+          "sanren_fuku": "1=2=5",
+          "wide": "2=5",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2372,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010106",
+          "venue": "別府",
+          "race_no": 6,
+          "race_name": "Ａ級予選",
+          "start_time": "23:03",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "徳永泰粋",
+              "p_win": 0.4209,
+              "p_top3": 0.595,
+              "score": 88.79
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "三木健正",
+              "p_win": 0.2489,
+              "p_top3": 0.3814,
+              "score": 84.3
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "小原亮哉",
+              "p_win": 0.103,
+              "p_top3": 0.3904,
+              "score": 88.51
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "西谷岳文",
+              "p_win": 0.0682,
+              "p_top3": 0.1647,
+              "score": 81.83
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "良永浩一",
+              "p_win": 0.0597,
+              "p_top3": 0.1907,
+              "score": 82.77
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "高橋清太郎",
+              "p_win": 0.0534,
+              "p_top3": 0.2497,
+              "score": 85.86
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "志水祐彦",
+              "p_win": 0.0459,
+              "p_top3": 0.2333,
+              "score": 84.82
+            }
+          ],
+          "nisya_tan": "1-5",
+          "sanren_tan": "1-5-2",
+          "nisya_fuku": "1=5",
+          "sanren_fuku": "1=2=5",
+          "wide": "1=5",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2017,
+          "zone": false
+        },
+        {
+          "race_id": "8620261224010107",
+          "venue": "別府",
+          "race_no": 7,
+          "race_name": "Ａ級初日特選",
+          "start_time": "23:30",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "薦田将伍",
+              "p_win": 0.2414,
+              "p_top3": 0.4358,
+              "score": 93.18
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "石田拓真",
+              "p_win": 0.2102,
+              "p_top3": 0.4096,
+              "score": 91.95
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "堀川敬太郎",
+              "p_win": 0.1741,
+              "p_top3": 0.3013,
+              "score": 91.0
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "野村賢",
+              "p_win": 0.1566,
+              "p_top3": 0.3099,
+              "score": 90.52
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "北野武史",
+              "p_win": 0.0954,
+              "p_top3": 0.3722,
+              "score": 92.87
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "柳谷崇",
+              "p_win": 0.0713,
+              "p_top3": 0.2028,
+              "score": 90.42
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "中村良二",
+              "p_win": 0.051,
+              "p_top3": 0.2345,
+              "score": 92.33
+            }
+          ],
+          "nisya_tan": "1-4",
+          "sanren_tan": "1-4-2",
+          "nisya_fuku": "1=4",
+          "sanren_fuku": "1=2=4",
+          "wide": "1=4",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2031,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010101",
+          "venue": "西武園",
+          "race_no": 1,
+          "race_name": "チャレンジ予選",
+          "start_time": "20:41",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "織茂雄一郎",
+              "p_win": 0.3922,
+              "p_top3": 0.5695,
+              "score": 78.41
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "中川拓也",
+              "p_win": 0.286,
+              "p_top3": 0.4248,
+              "score": 76.83
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "篠田樹",
+              "p_win": 0.1023,
+              "p_top3": 0.2274,
+              "score": 69.13
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "島田茂希",
+              "p_win": 0.0848,
+              "p_top3": 0.2556,
+              "score": 68.46
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "大澤哉太",
+              "p_win": 0.0805,
+              "p_top3": 0.2447,
+              "score": 70.03
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "瓦田勝也",
+              "p_win": 0.0406,
+              "p_top3": 0.2706,
+              "score": 71.38
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "廣川貞治",
+              "p_win": 0.0137,
+              "p_top3": 0.0634,
+              "score": 65.55
+            }
+          ],
+          "nisya_tan": "1-2",
+          "sanren_tan": "1-2-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.151,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010102",
+          "venue": "西武園",
+          "race_no": 2,
+          "race_name": "チャレンジ予選",
+          "start_time": "21:05",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "飯田怜治",
+              "p_win": 0.4097,
+              "p_top3": 0.6348,
+              "score": 76.4
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "佐藤譲士郎",
+              "p_win": 0.299,
+              "p_top3": 0.6405,
+              "score": 73.72
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "相川巧",
+              "p_win": 0.0959,
+              "p_top3": 0.3401,
+              "score": 70.21
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "加藤大輔",
+              "p_win": 0.0844,
+              "p_top3": 0.3382,
+              "score": 73.85
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "三登誉哲",
+              "p_win": 0.076,
+              "p_top3": 0.2904,
+              "score": 69.88
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "高瀬卓",
+              "p_win": 0.0189,
+              "p_top3": 0.0774,
+              "score": 64.76
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "嶋貫高大",
+              "p_win": 0.0161,
+              "p_top3": 0.1552,
+              "score": 67.71
+            }
+          ],
+          "nisya_tan": "1-3",
+          "sanren_tan": "1-3-2",
+          "nisya_fuku": "1=3",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=3",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.3076,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010103",
+          "venue": "西武園",
+          "race_no": 3,
+          "race_name": "チャレンジ予選",
+          "start_time": "21:29",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "桜井雄太",
+              "p_win": 0.3621,
+              "p_top3": 0.5917,
+              "score": 77.06
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "福田悠航",
+              "p_win": 0.2497,
+              "p_top3": 0.5504,
+              "score": 73.38
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "山村慮太",
+              "p_win": 0.1275,
+              "p_top3": 0.3255,
+              "score": 76.08
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "高嶋一朗",
+              "p_win": 0.0912,
+              "p_top3": 0.2579,
+              "score": 71.43
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "関根崇人",
+              "p_win": 0.0909,
+              "p_top3": 0.2591,
+              "score": 71.16
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "沢田勇治",
+              "p_win": 0.0652,
+              "p_top3": 0.1933,
+              "score": 69.68
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "柳澤達也",
+              "p_win": 0.0135,
+              "p_top3": 0.121,
+              "score": 68.18
+            }
+          ],
+          "nisya_tan": "1-3",
+          "sanren_tan": "1-3-2",
+          "nisya_fuku": "1=3",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=3",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2922,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010104",
+          "venue": "西武園",
+          "race_no": 4,
+          "race_name": "チャレンジ予選",
+          "start_time": "21:53",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "山本真",
+              "p_win": 0.5355,
+              "p_top3": 0.6948,
+              "score": 77.8
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "佐藤和典",
+              "p_win": 0.2192,
+              "p_top3": 0.3929,
+              "score": 76.0
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "臼井昌巨",
+              "p_win": 0.1502,
+              "p_top3": 0.2861,
+              "score": 72.84
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "光岡義洋",
+              "p_win": 0.0413,
+              "p_top3": 0.2246,
+              "score": 72.22
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "林洋二",
+              "p_win": 0.0296,
+              "p_top3": 0.1805,
+              "score": 69.68
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "戸ノ下太郎",
+              "p_win": 0.0139,
+              "p_top3": 0.1334,
+              "score": 67.96
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "近藤直幹",
+              "p_win": 0.0103,
+              "p_top3": 0.072,
+              "score": 65.75
+            }
+          ],
+          "nisya_tan": "1-2",
+          "sanren_tan": "1-2-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2392,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010105",
+          "venue": "西武園",
+          "race_no": 5,
+          "race_name": "チャレンジ予選",
+          "start_time": "22:18",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "長川達哉",
+              "p_win": 0.6826,
+              "p_top3": 0.866,
+              "score": 80.07
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "小林和彦",
+              "p_win": 0.0965,
+              "p_top3": 0.3601,
+              "score": 72.83
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "女屋文伸",
+              "p_win": 0.063,
+              "p_top3": 0.3336,
+              "score": 72.48
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "布居翼",
+              "p_win": 0.0612,
+              "p_top3": 0.1756,
+              "score": 66.27
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "吉田彰久",
+              "p_win": 0.0439,
+              "p_top3": 0.2486,
+              "score": 70.13
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "松本充生",
+              "p_win": 0.0411,
+              "p_top3": 0.1932,
+              "score": 68.28
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "坂本佳憲",
+              "p_win": 0.0116,
+              "p_top3": 0.1236,
+              "score": 67.75
+            }
+          ],
+          "nisya_tan": "1-2",
+          "sanren_tan": "1-2-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.101,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010106",
+          "venue": "西武園",
+          "race_no": 6,
+          "race_name": "チャレンジ予選",
+          "start_time": "22:45",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "渡邊諒馬",
+              "p_win": 0.6939,
+              "p_top3": 0.7649,
+              "score": 80.28
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "塩川真一郎",
+              "p_win": 0.1049,
+              "p_top3": 0.3863,
+              "score": 76.28
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "中嶋響",
+              "p_win": 0.0548,
+              "p_top3": 0.1978,
+              "score": 68.13
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "前島恭平",
+              "p_win": 0.0418,
+              "p_top3": 0.097,
+              "score": 64.29
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "龍門慎太郎",
+              "p_win": 0.0384,
+              "p_top3": 0.2373,
+              "score": 72.31
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "松本一成",
+              "p_win": 0.0337,
+              "p_top3": 0.1657,
+              "score": 69.2
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "塚本貴雄",
+              "p_win": 0.0326,
+              "p_top3": 0.237,
+              "score": 72.59
+            }
+          ],
+          "nisya_tan": "1-2",
+          "sanren_tan": "1-2-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.1214,
+          "zone": false
+        },
+        {
+          "race_id": "2620261224010107",
+          "venue": "西武園",
+          "race_no": 7,
+          "race_name": "チャレンジ予選",
+          "start_time": "23:12",
+          "lineup": "",
+          "segment": "men",
+          "riders": [
+            {
+              "car_no": 1,
+              "frame": 1,
+              "name": "滿田光紀",
+              "p_win": 0.629,
+              "p_top3": 0.8645,
+              "score": 80.19
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "藤田剣次",
+              "p_win": 0.1648,
+              "p_top3": 0.4315,
+              "score": 75.14
+            },
+            {
+              "car_no": 3,
+              "frame": 3,
+              "name": "山口直樹",
+              "p_win": 0.1314,
+              "p_top3": 0.2943,
+              "score": 71.71
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "富澤洋祐",
+              "p_win": 0.0282,
+              "p_top3": 0.2388,
+              "score": 70.4
+            },
+            {
+              "car_no": 5,
+              "frame": 5,
+              "name": "徳吉正治",
+              "p_win": 0.0222,
+              "p_top3": 0.1619,
+              "score": 68.78
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "鈴木雄一朗",
+              "p_win": 0.0169,
+              "p_top3": 0.0399,
+              "score": 63.58
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "石川一浩",
+              "p_win": 0.0074,
+              "p_top3": 0.1278,
+              "score": 67.91
+            }
+          ],
+          "nisya_tan": "1-2",
+          "sanren_tan": "1-2-3",
+          "nisya_fuku": "1=2",
+          "sanren_fuku": "1=2=3",
+          "wide": "1=2",
+          "waku_tan": "",
+          "waku_fuku": "",
+          "trio_mass": 1.2259,
+          "zone": false
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
