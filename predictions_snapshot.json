@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:43:58+00:00",
+  "generated_at": "2026-12-26T09:44:02+00:00",
   "model": "men U5 ensemble (seed-mean) + s_ord order / girls v1 ensemble (seed-only)",
   "days": [
     {
@@ -2212,7 +2212,7 @@
           "race_id": "3520261225010104",
           "venue": "平塚",
           "race_no": 4,
-          "race_name": "Ａ級予選",
+          "race_name": "Ａ級戦予　選",
           "start_time": "17:05",
           "lineup": "5:先行 1:追 7:追 4:押先 2:追 3:押先 6:追",
           "segment": "men",
@@ -2221,63 +2221,63 @@
               "car_no": 5,
               "frame": 5,
               "name": "松坂侑亮",
-              "p_win": 0.4448,
-              "p_top3": 0.8486,
+              "p_win": 0.47,
+              "p_top3": 0.7985,
               "score": 89.48
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "三ッ井武",
-              "p_win": 0.3137,
-              "p_top3": 0.847,
+              "p_win": 0.2532,
+              "p_top3": 0.8051,
               "score": 88.37
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "松本昂大",
-              "p_win": 0.0867,
-              "p_top3": 0.2731,
+              "p_win": 0.1184,
+              "p_top3": 0.2956,
               "score": 84.5
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "泉谷元樹",
-              "p_win": 0.0693,
-              "p_top3": 0.2298,
+              "p_win": 0.0685,
+              "p_top3": 0.2085,
               "score": 82.66
-            },
-            {
-              "car_no": 2,
-              "frame": 2,
-              "name": "山田晃久",
-              "p_win": 0.0374,
-              "p_top3": 0.2485,
-              "score": 85.33
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "川野正芳",
-              "p_win": 0.0315,
-              "p_top3": 0.1756,
+              "p_win": 0.0369,
+              "p_top3": 0.1898,
               "score": 82.54
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "山田晃久",
+              "p_win": 0.0367,
+              "p_top3": 0.2638,
+              "score": 85.33
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "橋本紀彰",
-              "p_win": 0.0168,
-              "p_top3": 0.3073,
+              "p_win": 0.0163,
+              "p_top3": 0.2818,
               "score": 82.38
             }
           ],
           "nisya_tan": "5-1",
-          "sanren_tan": "5-1-7",
+          "sanren_tan": "5-1-3",
           "nisya_fuku": "1=5",
-          "sanren_fuku": "1=5=7",
+          "sanren_fuku": "1=3=5",
           "wide": "1=5",
           "waku_tan": "",
           "waku_fuku": "",
@@ -2288,7 +2288,7 @@
           "race_id": "3520261225010105",
           "venue": "平塚",
           "race_no": 5,
-          "race_name": "Ａ級初日特選",
+          "race_name": "Ａ級戦初特選",
           "start_time": "17:29",
           "lineup": "6:先行 1:追 2:自在 3:押先 5:追 4:押先 7:追",
           "segment": "men",
@@ -2297,62 +2297,62 @@
               "car_no": 3,
               "frame": 3,
               "name": "中村隆生",
-              "p_win": 0.3578,
-              "p_top3": 0.6704,
+              "p_win": 0.3814,
+              "p_top3": 0.6708,
               "score": 95.4
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "成松春樹",
-              "p_win": 0.1705,
-              "p_top3": 0.4336,
+              "p_win": 0.1503,
+              "p_top3": 0.4547,
               "score": 94.48
-            },
-            {
-              "car_no": 6,
-              "frame": 6,
-              "name": "中村弘之輔",
-              "p_win": 0.141,
-              "p_top3": 0.3253,
-              "score": 92.0
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "川口直人",
-              "p_win": 0.1141,
-              "p_top3": 0.4806,
+              "p_win": 0.1273,
+              "p_top3": 0.4415,
               "score": 92.69
+            },
+            {
+              "car_no": 6,
+              "frame": 6,
+              "name": "中村弘之輔",
+              "p_win": 0.1185,
+              "p_top3": 0.3397,
+              "score": 92.0
             },
             {
               "car_no": 4,
               "frame": 4,
               "name": "林敬宏",
-              "p_win": 0.1079,
-              "p_top3": 0.3783,
+              "p_win": 0.1046,
+              "p_top3": 0.354,
               "score": 93.11
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "山田敦也",
-              "p_win": 0.0716,
-              "p_top3": 0.4731,
+              "p_win": 0.0797,
+              "p_top3": 0.4791,
               "score": 94.0
             },
             {
               "car_no": 7,
               "frame": 6,
               "name": "森安崇之",
-              "p_win": 0.0371,
-              "p_top3": 0.2101,
+              "p_win": 0.0383,
+              "p_top3": 0.1971,
               "score": 91.46
             }
           ],
-          "nisya_tan": "3-2",
-          "sanren_tan": "3-2-5",
-          "nisya_fuku": "2=3",
+          "nisya_tan": "3-5",
+          "sanren_tan": "3-5-2",
+          "nisya_fuku": "3=5",
           "sanren_fuku": "2=3=5",
           "wide": "2=3",
           "waku_tan": "",
@@ -2364,140 +2364,141 @@
           "race_id": "3520261225010106",
           "venue": "平塚",
           "race_no": 6,
-          "race_name": "ガールズ予選１",
+          "race_name": "Ｌ級戦ガ予１",
           "start_time": "17:54",
           "lineup": "3:自在 1:追 5:追 7:押先 4:自在 2:追 6:追",
-          "segment": "girls",
+          "segment": "men",
           "riders": [
             {
               "car_no": 7,
               "frame": 6,
               "name": "大浦彩瑛",
-              "p_win": 0.6682,
-              "p_top3": 0.9278,
+              "p_win": 0.686,
+              "p_top3": 0.9111,
               "score": 56.36
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "中島瞳",
-              "p_win": 0.3157,
-              "p_top3": 0.7901,
+              "p_win": 0.1783,
+              "p_top3": 0.7722,
               "score": 54.96
-            },
-            {
-              "car_no": 4,
-              "frame": 4,
-              "name": "高木佑真",
-              "p_win": 0.0091,
-              "p_top3": 0.4776,
-              "score": 50.96
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "高橋智香",
-              "p_win": 0.0055,
-              "p_top3": 0.3692,
+              "p_win": 0.0551,
+              "p_top3": 0.4319,
               "score": 50.42
+            },
+            {
+              "car_no": 4,
+              "frame": 4,
+              "name": "高木佑真",
+              "p_win": 0.0479,
+              "p_top3": 0.2555,
+              "score": 50.96
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "伊藤のぞみ",
-              "p_win": 0.0012,
-              "p_top3": 0.1882,
+              "p_win": 0.0131,
+              "p_top3": 0.3108,
               "score": 48.7
-            },
-            {
-              "car_no": 2,
-              "frame": 2,
-              "name": "溝口香奈",
-              "p_win": 0.0001,
-              "p_top3": 0.0044,
-              "score": 46.42
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "中原恭恵",
-              "p_win": 0.0001,
-              "p_top3": 0.0093,
+              "p_win": 0.012,
+              "p_top3": 0.0906,
               "score": 46.72
+            },
+            {
+              "car_no": 2,
+              "frame": 2,
+              "name": "溝口香奈",
+              "p_win": 0.0075,
+              "p_top3": 0.0341,
+              "score": 46.42
             }
           ],
           "nisya_tan": "7-3",
-          "sanren_tan": "7-3-4",
+          "sanren_tan": "7-3-1",
           "nisya_fuku": "3=7",
-          "sanren_fuku": "3=4=7",
+          "sanren_fuku": "1=3=7",
           "wide": "3=7",
           "waku_tan": "",
           "waku_fuku": "",
-          "zone_missing_reason": "GIRLS_NO_ZONE"
+          "trio_mass": 2.2789,
+          "zone": true
         },
         {
           "race_id": "3520261225010107",
           "venue": "平塚",
           "race_no": 7,
-          "race_name": "ガールズ予選１",
+          "race_name": "Ｌ級戦ガ予１",
           "start_time": "18:19",
           "lineup": "4:先行 1:追 2:自在 7:追 6:自在 5:追 3:追",
-          "segment": "girls",
+          "segment": "men",
           "riders": [
             {
               "car_no": 4,
               "frame": 4,
               "name": "酒井亜樹",
-              "p_win": 0.9181,
-              "p_top3": 0.979,
+              "p_win": 0.5232,
+              "p_top3": 0.7825,
               "score": 58.33
             },
             {
               "car_no": 6,
               "frame": 6,
               "name": "松本詩乃",
-              "p_win": 0.0671,
-              "p_top3": 0.7921,
+              "p_win": 0.1818,
+              "p_top3": 0.7186,
               "score": 55.04
             },
             {
               "car_no": 2,
               "frame": 2,
               "name": "西脇美唯奈",
-              "p_win": 0.013,
-              "p_top3": 0.7346,
+              "p_win": 0.0814,
+              "p_top3": 0.3732,
               "score": 53.07
             },
             {
               "car_no": 5,
               "frame": 5,
               "name": "中川諒子",
-              "p_win": 0.0011,
-              "p_top3": 0.191,
+              "p_win": 0.0772,
+              "p_top3": 0.3891,
               "score": 50.94
+            },
+            {
+              "car_no": 7,
+              "frame": 6,
+              "name": "松下彩也香",
+              "p_win": 0.0692,
+              "p_top3": 0.1666,
+              "score": 46.61
             },
             {
               "car_no": 1,
               "frame": 1,
               "name": "高崎千賀",
-              "p_win": 0.0003,
-              "p_top3": 0.1043,
+              "p_win": 0.0598,
+              "p_top3": 0.3036,
               "score": 47.66
             },
             {
               "car_no": 3,
               "frame": 3,
               "name": "藤原亜衣里",
-              "p_win": 0.0001,
-              "p_top3": 0.0047,
-              "score": 46.61
-            },
-            {
-              "car_no": 7,
-              "frame": 6,
-              "name": "松下彩也香",
-              "p_win": 0.0001,
-              "p_top3": 0.0078,
+              "p_win": 0.0074,
+              "p_top3": 0.0524,
               "score": 46.61
             }
           ],
@@ -2508,7 +2509,8 @@
           "wide": "4=6",
           "waku_tan": "",
           "waku_fuku": "",
-          "zone_missing_reason": "GIRLS_NO_ZONE"
+          "trio_mass": 1.7609,
+          "zone": false
         },
         {
           "race_id": "3520261225010108",
